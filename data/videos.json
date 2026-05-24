@@ -1,0 +1,19 @@
+[
+  {
+    "id": "45907aba",
+    "url": "https://www.instagram.com/reel/DYHYGzXtIZP/?igsh=cnM4bHd6dGI2Zmcz",
+    "title": "Video by thecleancoder",
+    "transcript": "REST APIs have been the backbone of the internet for over 20 years. MCP is about to change that. Let us first understand what problem does a MCP solves. Right now if you want an AI like chat GPT or clod to interact with your database, Slack or GitHub, you have to manually build a custom integration for each one. But MCP is a universal adapter. All of the custom integrations will be replaced by MCP layer. MCP stands for Model Context Protocol. Think of it like this. HTTP is a protocol that lets your browser talk to your server whereas MCP is a protocol that lets your AI model talk to your tools, data and services. Same idea but completely different layer. Now let us understand how MCP is different than REST API. A REST API is a contract. You call an endpoint, you get a response and then whereas MCP is a conversation. The AI model tells MCP server that what exactly it wants. Then the server exposes tools, resources and prompts. And the AI decides which tool to use, in what order, everything automatically. In simple terms, to REST APIs you ask one question, you get one answer whereas in case of MCP you give a goal and AI figures out all automatically. Now let us try to understand this with an example. Let's assume an condition. Every time a PR is merged to GitHub, you are simply going to summarize all the changes and post all the changes into the Slack group. With REST APIs you are going to write a code to call GitHub, parse the response, call Slack and format the message and send it. Call manually whereas in case of MCP you tell an AI agent, whenever my PR is merged, just simply summarize all the changes and post it to Slack. And AI here uses MCP to connect GitHub and Slack and everything else is handled by AI automatically. MCP is going to change how developer builds with AI. Comment down MCP if you want me to build your first MCP server from scratch.",
+    "duration": 103.677,
+    "status": "ready",
+    "error": "\u001b[0;31mERROR:\u001b[0m [Instagram] DYHYGzXtIZP: Requested content is not available, rate-limit reached or login required. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies",
+    "scores": {
+      "creativity": 7,
+      "newness": 6,
+      "se_useful": 8,
+      "total": 7.05
+    },
+    "added_at": "2026-05-10T20:50:04.526069",
+    "processed_at": "2026-05-14T08:18:05.962063"
+  }
+]
