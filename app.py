@@ -97,8 +97,8 @@ def add_video():
     url  = (data.get("url") or "").strip()
     if not url:
         return jsonify({"error": "URL required"}), 400
-    if "instagram.com" not in url and "instagr.am" not in url:
-        return jsonify({"error": "Must be an Instagram URL"}), 400
+    # if "instagram.com" not in url and "instagr.am" not in url:
+    #     return jsonify({"error": "Must be an Instagram URL"}), 400
     videos = ag.get_videos()
     if len(videos) >= 10:
         return jsonify({"error": "Maximum 10 videos. Remove one first."}), 400

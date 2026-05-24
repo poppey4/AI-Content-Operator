@@ -1,4 +1,4 @@
-# InstaScheduler — CLAUDE.md
+# PostScheduler — CLAUDE.md
 
 ## What it does
 - Manages up to 10 Instagram video links (via UI or links.txt)
